@@ -10,7 +10,7 @@
 ![Language](https://img.shields.io/badge/language-C%2B%2B-orange?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
 
-[**▶ Run it live on Wokwi**](PASTE-YOUR-WOKWI-LINK-HERE)
+[**▶ Run it live on Wokwi**]( https://wokwi.com/projects/482651120668794881)
 
 <br>
 
@@ -104,7 +104,7 @@ flowchart LR
 
 ### Run in Wokwi
 
-1. Open the [Wokwi project](PASTE-YOUR-WOKWI-LINK-HERE).
+1. Open the [Wokwi project]( https://wokwi.com/projects/482651120668794881).
 2. Press the green **Play** button.
 3. Click once inside the simulator so the browser allows audio.
 4. Drag the **HC-SR04** distance slider. The OLED distance follows it, and the buzzer sounds at 30 cm or less.
@@ -113,7 +113,7 @@ flowchart LR
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/esp32-radar-scanner.git
+   git clone https://github.com/mitrajitdixit-svg/esp32-radar-scanner.git
    ```
 2. Install the libraries in [`libraries.txt`](libraries.txt):
    - Adafruit GFX Library
